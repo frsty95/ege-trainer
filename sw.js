@@ -1,5 +1,5 @@
 /* Офлайн-режим: кладём все файлы сайта в кэш при первом открытии. При обновлении сайта увеличь VERSION. */
-const VERSION = 'ege-v1';
+const VERSION = 'ege-v2';
 const FILES = [
   './', './index.html', './manifest.json', './css/style.css',
   './js/app.js', './js/generators.js',
