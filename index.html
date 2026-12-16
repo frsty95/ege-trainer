@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЕГЭ-тренажёр: русский, профмат, информатика</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ЕГЭ">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#3b5bdb">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="logo">ЕГЭ<span>·</span>тренажёр</a>
+    <nav id="subjectNav" class="subject-nav"></nav>
+  </header>
+  <main id="app" class="container"></main>
+  <footer class="footer">
+    Учебный проект для подготовки. Структура экзаменов сверена с материалами ФИПИ (модель ЕГЭ‑2026, сохранена на 2027 год).
+    Официальные демоверсии и открытый банк заданий смотрите на <a href="https://fipi.ru" target="_blank" rel="noopener">fipi.ru</a>.
+  </footer>
+
+  <!-- Данные (обычные скрипты, чтобы сайт открывался даже двойным кликом по index.html) -->
+  <script src="data/russian.js"></script>
+  <script src="data/math.js"></script>
+  <script src="data/informatics.js"></script>
+  <script src="data/sources.js"></script>
+  <script src="js/generators.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      navigator.serviceWorker.register('sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>
